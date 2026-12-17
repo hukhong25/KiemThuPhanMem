@@ -1,7 +1,8 @@
 package com.bookstore.book_sell_service.repositories;
 
 import com.bookstore.book_sell_service.dto.responses.DanhGiaResponse;
-import com.bookstore.book_sell_service.entity.DanhGia;
+import com.bookstore.book_sell_service.mapper.entity.DanhGia;
+
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;

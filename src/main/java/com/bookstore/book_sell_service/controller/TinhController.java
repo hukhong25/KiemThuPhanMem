@@ -2,7 +2,7 @@ package com.bookstore.book_sell_service.controller;
 
 import com.bookstore.book_sell_service.dto.request.ApiResponse;
 import com.bookstore.book_sell_service.dto.request.TinhRequest;
-import com.bookstore.book_sell_service.entity.Tinh;
+import com.bookstore.book_sell_service.mapper.entity.Tinh;
 import com.bookstore.book_sell_service.services.TinhService;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;

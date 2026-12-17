@@ -2,7 +2,8 @@ package com.bookstore.book_sell_service.mapper;
 
 import com.bookstore.book_sell_service.dto.request.GiamGiaRequest;
 import com.bookstore.book_sell_service.dto.responses.GiamGiaResponse;
-import com.bookstore.book_sell_service.entity.GiamGia;
+import com.bookstore.book_sell_service.mapper.entity.GiamGia;
+
 import org.mapstruct.Mapper;
 import org.mapstruct.MappingTarget;
 

@@ -4,12 +4,12 @@ import com.bookstore.book_sell_service.dto.request.KhachHang.KhachHangCreationRe
 import com.bookstore.book_sell_service.dto.request.KhachHang.KhachHangUpdatePassWordRequest;
 import com.bookstore.book_sell_service.dto.request.KhachHang.KhachHangUpdateRequest;
 import com.bookstore.book_sell_service.dto.responses.KHResponse;
-import com.bookstore.book_sell_service.entity.KhachHang;
-import com.bookstore.book_sell_service.entity.QuanHuyen;
 import com.bookstore.book_sell_service.enums.Role;
 import com.bookstore.book_sell_service.exception.AppException;
 import com.bookstore.book_sell_service.exception.ErrorCode;
 import com.bookstore.book_sell_service.mapper.UserMapper;
+import com.bookstore.book_sell_service.mapper.entity.KhachHang;
+import com.bookstore.book_sell_service.mapper.entity.QuanHuyen;
 import com.bookstore.book_sell_service.repositories.KhachHangRepository;
 import com.bookstore.book_sell_service.repositories.QuanHuyenRepository;
 import lombok.AccessLevel;

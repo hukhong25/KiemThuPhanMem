@@ -2,8 +2,7 @@ package com.bookstore.book_sell_service.controller;
 
 import com.bookstore.book_sell_service.dto.request.ApiResponse;
 import com.bookstore.book_sell_service.dto.request.QuanHuyenRequest;
-
-import com.bookstore.book_sell_service.entity.QuanHuyen;
+import com.bookstore.book_sell_service.mapper.entity.QuanHuyen;
 import com.bookstore.book_sell_service.services.QuanHuyenService;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;

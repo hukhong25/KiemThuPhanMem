@@ -2,7 +2,8 @@ package com.bookstore.book_sell_service.mapper;
 
 import com.bookstore.book_sell_service.dto.request.TacGiaRequest;
 import com.bookstore.book_sell_service.dto.responses.TacGiaResponse;
-import com.bookstore.book_sell_service.entity.TacGia;
+import com.bookstore.book_sell_service.mapper.entity.TacGia;
+
 import org.mapstruct.Mapper;
 import org.mapstruct.MappingTarget;
 

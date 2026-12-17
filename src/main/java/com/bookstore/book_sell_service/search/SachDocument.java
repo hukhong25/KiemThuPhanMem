@@ -1,7 +1,5 @@
 package com.bookstore.book_sell_service.search;
 
-import com.bookstore.book_sell_service.entity.Sach;
-
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -11,6 +9,8 @@ import org.springframework.data.elasticsearch.annotations.Document;
 import org.springframework.data.elasticsearch.annotations.Field;
 import org.springframework.data.elasticsearch.annotations.FieldType;
 import org.springframework.data.elasticsearch.annotations.Setting;
+
+import com.bookstore.book_sell_service.mapper.entity.Sach;
 
 @Data
 @Builder

@@ -1,7 +1,8 @@
 package com.bookstore.book_sell_service.mapper;
 
 import com.bookstore.book_sell_service.dto.request.LoaiSach.LoaiSachRequest;
-import com.bookstore.book_sell_service.entity.LoaiSach;
+import com.bookstore.book_sell_service.mapper.entity.LoaiSach;
+
 import org.mapstruct.Mapper;
 import org.mapstruct.MappingTarget;
 

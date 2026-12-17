@@ -2,11 +2,11 @@ package com.bookstore.book_sell_service.services;
 
 import com.bookstore.book_sell_service.dto.request.DanhGia.DanhGiaRequest;
 import com.bookstore.book_sell_service.dto.responses.DanhGiaResponse;
-import com.bookstore.book_sell_service.entity.DanhGia;
-import com.bookstore.book_sell_service.entity.KhachHang;
-import com.bookstore.book_sell_service.entity.Sach;
 import com.bookstore.book_sell_service.exception.AppException;
 import com.bookstore.book_sell_service.exception.ErrorCode;
+import com.bookstore.book_sell_service.mapper.entity.DanhGia;
+import com.bookstore.book_sell_service.mapper.entity.KhachHang;
+import com.bookstore.book_sell_service.mapper.entity.Sach;
 import com.bookstore.book_sell_service.repositories.DanhGiaRepository;
 import com.bookstore.book_sell_service.repositories.KhachHangRepository;
 import com.bookstore.book_sell_service.repositories.SachRepository;

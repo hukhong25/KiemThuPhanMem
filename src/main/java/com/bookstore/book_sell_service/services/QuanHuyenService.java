@@ -1,9 +1,9 @@
 package com.bookstore.book_sell_service.services;
 
 import com.bookstore.book_sell_service.dto.request.QuanHuyenRequest;
-import com.bookstore.book_sell_service.entity.QuanHuyen;
-import com.bookstore.book_sell_service.entity.Tinh;
 import com.bookstore.book_sell_service.mapper.QuanHuyenMapper;
+import com.bookstore.book_sell_service.mapper.entity.QuanHuyen;
+import com.bookstore.book_sell_service.mapper.entity.Tinh;
 import com.bookstore.book_sell_service.repositories.QuanHuyenRepository;
 import com.bookstore.book_sell_service.repositories.TinhRepository;
 import lombok.AccessLevel;

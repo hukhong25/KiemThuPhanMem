@@ -3,8 +3,9 @@ package com.bookstore.book_sell_service.mapper;
 import com.bookstore.book_sell_service.dto.request.Sach.SachCreationalRequest;
 import com.bookstore.book_sell_service.dto.request.Sach.SachUpdateRequest;
 import com.bookstore.book_sell_service.dto.responses.SachResponse;
-import com.bookstore.book_sell_service.entity.HinhAnh;
-import com.bookstore.book_sell_service.entity.Sach;
+import com.bookstore.book_sell_service.mapper.entity.HinhAnh;
+import com.bookstore.book_sell_service.mapper.entity.Sach;
+
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 import org.mapstruct.MappingTarget;

@@ -46,7 +46,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"userName\": \"user{{$timestamp}}\",\n  \"matKhau\": \"Password123\",\n  \"hoTen\": \"Nguyễn Văn Test\",\n  \"email\": \"user{{$timestamp}}@gmail.com\",\n  \"soDT\": \"09{{$timestamp}}\",\n  \"diaChi\": \"123 Đường Sách, Q. Cầu Giấy, Hà Nội\",\n  \"maQuanHuyen\": 1\n}",
+              "raw": "{\n  \"userName\": \"khachhang01\",\n  \"matKhau\": \"Password123\",\n  \"hoTen\": \"Nguyễn Văn Test\",\n  \"email\": \"khachhang01@gmail.com\",\n  \"soDT\": \"0901234567\",\n  \"diaChi\": \"123 Đường Sách, Q. Cầu Giấy, Hà Nội\",\n  \"maQuanHuyen\": 1\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -1091,7 +1091,7 @@
               }
             ],
             "url": {
-              "raw": "{{base_url}}/sach/search?term=sach_khong_ton_tai_xyz123",
+              "raw": "{{base_url}}/sach/search?term=sach_khong_ton_tai_xyz",
               "host": [
                 "{{base_url}}"
               ],
@@ -3390,7 +3390,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"maSach\": 1,\n  \"soSao\": 5,\n  \"binhLuan\": \"Sách rất hay, phục vụ chu đáo!\"\n}",
+              "raw": "{\n  \"maSach\": 1,\n  \"soSao\": 5,\n  \"binhLuan\": \"Sách rất hay!\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -4491,7 +4491,7 @@
           }
         },
         {
-          "name": "SEC_08 - [Burp Suite] Price Manipulation (Thao túng giá)",
+          "name": "SEC_08 - [Burp Suite] Price Manipulation (Thao túng giá sách)",
           "event": [
             {
               "listen": "test",
@@ -4529,7 +4529,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"tenNguoiNhan\": \"Hacker\",\n  \"diaChiGiaoHang\": \"Ha Noi\",\n  \"phiGiaoHang\": 30000,\n  \"donGia\": 1,\n  \"tongTien\": 1\n}",
+              "raw": "{\n  \"tenNguoiNhan\": \"Hacker\",\n  \"diaChiGiaoHang\": \"Ha Noi\",\n  \"phiGiaoHang\": 30000,\n  \"donGia\": 1000,\n  \"tongTien\": 1000,\n  \"soDTNguoiNhan\": \"0912345678\",\n  \"maQuanHuyen\": 1,\n  \"maPTTT\": 1\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -4615,7 +4615,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"maSach\": 1,\n  \"soSao\": 5,\n  \"binhLuan\": \"<script>alert('xss_attack')</script>\"\n}",
+              "raw": "{\n  \"maSach\": 1,\n  \"soSao\": 5,\n  \"binhLuan\": \"<script>alert('xss')</script>\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -4752,7 +4752,7 @@
           }
         },
         {
-          "name": "SEC_14 - [Burp Suite] Truy cập trái phép API Quản trị",
+          "name": "SEC_14 - [Burp Suite] Truy cập trái phép API Quản trị Nhân viên",
           "event": [
             {
               "listen": "test",

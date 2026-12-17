@@ -1,8 +1,8 @@
 package com.bookstore.book_sell_service.services;
 
 import com.bookstore.book_sell_service.dto.request.LoaiSach.LoaiSachRequest;
-import com.bookstore.book_sell_service.entity.LoaiSach;
 import com.bookstore.book_sell_service.mapper.LoaiSachMapper;
+import com.bookstore.book_sell_service.mapper.entity.LoaiSach;
 import com.bookstore.book_sell_service.repositories.TheLoaiRepository;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;

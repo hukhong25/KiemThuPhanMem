@@ -1,8 +1,9 @@
 package com.bookstore.book_sell_service.repositories;
 
-import com.bookstore.book_sell_service.entity.TacGia;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
+
+import com.bookstore.book_sell_service.mapper.entity.TacGia;
 
 @Repository
 public interface TacGiaRepository extends JpaRepository<TacGia, Long> {

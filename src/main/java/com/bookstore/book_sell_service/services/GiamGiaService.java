@@ -2,8 +2,8 @@ package com.bookstore.book_sell_service.services;
 
 import com.bookstore.book_sell_service.dto.request.GiamGiaRequest;
 import com.bookstore.book_sell_service.dto.responses.GiamGiaResponse;
-import com.bookstore.book_sell_service.entity.GiamGia;
 import com.bookstore.book_sell_service.mapper.GiamGiaMapper;
+import com.bookstore.book_sell_service.mapper.entity.GiamGia;
 import com.bookstore.book_sell_service.repositories.GiamGiaRepository;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;

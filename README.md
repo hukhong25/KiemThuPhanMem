@@ -13,7 +13,7 @@
 
 ## 🛠️ Công nghệ Sử dụng (Tech Stack)
 
-- **Ngôn ngữ & Nền tảng:** Java 21, Spring Boot 3.5.6
+- **Ngôn ngữ & Nền tảng:** Java 25 (LTS), Spring Boot 3.5.6
 - **Cơ sở dữ liệu:** MySQL 8.0 (kết nối qua Spring Data JPA / Hibernate)
 - **Công cụ tìm kiếm:** Elasticsearch 8.x (tìm kiếm sách theo từ khóa, danh mục)
 - **Bảo mật & Phân quyền:** Spring Security 6, OAuth2 Resource Server, Nimbus Jose JWT
@@ -59,7 +59,7 @@
 ## 🚀 Hướng dẫn Cài đặt & Khởi chạy
 
 ### 1. Yêu cầu môi trường
-- **JDK:** Java Development Kit 21 trở lên
+- **JDK:** Java Development Kit 25 trở lên
 - **MySQL:** Phiên bản 8.0 trở lên
 - **Elasticsearch:** Phiên bản 8.x (tùy chọn cho tính năng tìm kiếm nâng cao)
 

@@ -1,7 +1,7 @@
 package com.bookstore.book_sell_service.configuration;
 
-import com.bookstore.book_sell_service.entity.*;
 import com.bookstore.book_sell_service.enums.Role;
+import com.bookstore.book_sell_service.mapper.entity.*;
 import com.bookstore.book_sell_service.repositories.*;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;

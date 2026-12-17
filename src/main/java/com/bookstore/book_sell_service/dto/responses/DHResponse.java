@@ -1,7 +1,7 @@
 package com.bookstore.book_sell_service.dto.responses;
 
 
-import com.bookstore.book_sell_service.entity.*;
+import com.bookstore.book_sell_service.mapper.entity.*;
 import com.fasterxml.jackson.annotation.JsonBackReference;
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import jakarta.persistence.*;

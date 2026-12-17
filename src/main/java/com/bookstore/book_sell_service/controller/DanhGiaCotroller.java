@@ -3,7 +3,7 @@ package com.bookstore.book_sell_service.controller;
 import com.bookstore.book_sell_service.dto.request.ApiResponse;
 import com.bookstore.book_sell_service.dto.request.DanhGia.DanhGiaRequest;
 import com.bookstore.book_sell_service.dto.responses.DanhGiaResponse;
-import com.bookstore.book_sell_service.entity.DanhGia;
+import com.bookstore.book_sell_service.mapper.entity.DanhGia;
 import com.bookstore.book_sell_service.services.DanhGiaService;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;

@@ -2,7 +2,8 @@ package com.bookstore.book_sell_service.mapper;
 
 import com.bookstore.book_sell_service.dto.request.DonHang.DonHangCreate;
 import com.bookstore.book_sell_service.dto.responses.DHResponse;
-import com.bookstore.book_sell_service.entity.DonHang;
+import com.bookstore.book_sell_service.mapper.entity.DonHang;
+
 import org.mapstruct.Mapper;
 
 import java.util.List;

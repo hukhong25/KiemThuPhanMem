@@ -5,7 +5,7 @@ import com.bookstore.book_sell_service.dto.request.KhachHang.KhachHangCreationRe
 import com.bookstore.book_sell_service.dto.request.KhachHang.KhachHangUpdatePassWordRequest;
 import com.bookstore.book_sell_service.dto.request.KhachHang.KhachHangUpdateRequest;
 import com.bookstore.book_sell_service.dto.responses.KHResponse;
-import com.bookstore.book_sell_service.entity.KhachHang;
+import com.bookstore.book_sell_service.mapper.entity.KhachHang;
 import com.bookstore.book_sell_service.services.KhachHangService;
 import jakarta.validation.Valid;
 

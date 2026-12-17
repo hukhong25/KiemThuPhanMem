@@ -1,6 +1,7 @@
 package com.bookstore.book_sell_service.dto.responses;
 
-import com.bookstore.book_sell_service.entity.Sach;
+import com.bookstore.book_sell_service.mapper.entity.Sach;
+
 import lombok.*;
 import lombok.experimental.FieldDefaults;
 

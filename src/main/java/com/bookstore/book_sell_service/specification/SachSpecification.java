@@ -1,9 +1,10 @@
 package com.bookstore.book_sell_service.specification;
 
 
-import com.bookstore.book_sell_service.entity.Sach;
 import jakarta.persistence.criteria.Predicate;
 import org.springframework.data.jpa.domain.Specification;
+
+import com.bookstore.book_sell_service.mapper.entity.Sach;
 
 public class SachSpecification {
     // ây dựng điều kiện truy vấn động

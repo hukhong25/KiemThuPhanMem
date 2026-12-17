@@ -5,7 +5,7 @@ import com.bookstore.book_sell_service.dto.request.Sach.SachCreationalRequest;
 import com.bookstore.book_sell_service.dto.request.Sach.SachFilterRequest;
 import com.bookstore.book_sell_service.dto.request.Sach.SachUpdateRequest;
 import com.bookstore.book_sell_service.dto.responses.SachResponse;
-import com.bookstore.book_sell_service.entity.Sach;
+import com.bookstore.book_sell_service.mapper.entity.Sach;
 import com.bookstore.book_sell_service.search.SachDocument;
 import com.bookstore.book_sell_service.services.SachSearchService;
 import com.bookstore.book_sell_service.services.SachService;

@@ -4,12 +4,12 @@ import com.bookstore.book_sell_service.dto.request.NhanVien.NhanVienCreationalRe
 import com.bookstore.book_sell_service.dto.request.NhanVien.NhanVienUpdateRequest;
 import com.bookstore.book_sell_service.dto.responses.KHResponse;
 import com.bookstore.book_sell_service.dto.responses.NVResponse;
-import com.bookstore.book_sell_service.entity.KhachHang;
-import com.bookstore.book_sell_service.entity.NhanVien;
 import com.bookstore.book_sell_service.enums.Role;
 import com.bookstore.book_sell_service.exception.AppException;
 import com.bookstore.book_sell_service.exception.ErrorCode;
 import com.bookstore.book_sell_service.mapper.NhanVienMapper;
+import com.bookstore.book_sell_service.mapper.entity.KhachHang;
+import com.bookstore.book_sell_service.mapper.entity.NhanVien;
 import com.bookstore.book_sell_service.repositories.NhanVienRepository;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;

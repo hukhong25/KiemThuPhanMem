@@ -2,8 +2,8 @@ package com.bookstore.book_sell_service.services;
 
 import com.bookstore.book_sell_service.dto.request.TacGiaRequest;
 import com.bookstore.book_sell_service.dto.responses.TacGiaResponse;
-import com.bookstore.book_sell_service.entity.TacGia;
 import com.bookstore.book_sell_service.mapper.TacGiaMapper;
+import com.bookstore.book_sell_service.mapper.entity.TacGia;
 import com.bookstore.book_sell_service.repositories.TacGiaRepository;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;

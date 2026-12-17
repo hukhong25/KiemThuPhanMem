@@ -1,8 +1,8 @@
 package com.bookstore.book_sell_service.services;
 
 import com.bookstore.book_sell_service.dto.request.TinhRequest;
-import com.bookstore.book_sell_service.entity.Tinh;
 import com.bookstore.book_sell_service.mapper.TinhMapper;
+import com.bookstore.book_sell_service.mapper.entity.Tinh;
 import com.bookstore.book_sell_service.repositories.TinhRepository;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;
